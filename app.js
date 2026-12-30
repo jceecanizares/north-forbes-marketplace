@@ -1,7 +1,7 @@
 // North Forbes Mapandan Marketplace — Interactive Engine V3
 // SINGLE-VARIABLE KILL SWITCH: Update MESSENGER_URL once if destination Page ever changes.
 window.NF_CONFIG = {
-  SHEET_WEBHOOK_URL: "", // Paste your JC-owned Google Apps Script Web App URL here
+  SHEET_WEBHOOK_URL: "https://script.google.com/macros/s/AKfycbwkhoAZXHsLCv-ySFwDAzkqk9RHOW-phDFonuwlNHaoO_qbtlnX7Fapbwjw6jHkx5Ps/exec", // Live u/0 North_Forbes_Mapandan_Lead_Hub
   MESSENGER_URL: "https://m.me/697338626803051",
   FB_DISPLAY_NAME: "JC Canizares"
 };
