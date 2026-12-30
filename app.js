@@ -297,11 +297,11 @@ window.submitNFSurvey = async function ({ formType, payload, textSummary, result
   if (window.NF_CONFIG.SHEET_WEBHOOK_URL) {
     try {
       const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 1800);
+      const t = setTimeout(() => ctrl.abort(), 6000);
       await fetch(window.NF_CONFIG.SHEET_WEBHOOK_URL, {
         method: "POST",
         mode: "no-cors",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(fullPayload),
         signal: ctrl.signal
       });
